@@ -203,8 +203,14 @@ function destinationDirectory() {
     for (const type of ['touchend', 'touchcancel']) {
       stage.addEventListener(type, event => {
         if (!Array.from(event.changedTouches).some(t => t.identifier === drag?.id)) return;
-        if (drag.moved && event.cancelable) event.preventDefault();
+        // WebKit can hit a different face behind the center of a rotated cube.
+        const bounds = stage.getBoundingClientRect();
+        const centerTap = type === 'touchend' && !drag.moved &&
+          Math.abs(drag.x - bounds.left - bounds.width / 2) < cube.offsetWidth * .32 &&
+          Math.abs(drag.y - bounds.top - bounds.height / 2) < cube.offsetHeight * .35;
+        if ((drag.moved || centerTap) && event.cancelable) event.preventDefault();
         finishDrag();
+        if (centerTap) faces[((nearestTurn() % faces.length) + faces.length) % faces.length].click();
       }, { passive: false });
     }
   }
