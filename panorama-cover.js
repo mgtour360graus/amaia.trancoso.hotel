@@ -13,6 +13,16 @@
     const base = location.protocol === 'file:' ? 'http://127.0.0.1:8879/visor-amaia.html' : 'visor-amaia.html';
     const url = new URL(base, location.href);
     url.searchParams.set('media-index', number);
+    const tour = frame.contentDocument?.querySelector('iframe')?.contentWindow?.tour;
+    if (tour) {
+      try {
+        const playlist = tour._getRootPlayer()?.mainPlayList;
+        if (playlist && playlist.get('selectedIndex') >= 0) {
+          if (playlist.get('selectedIndex') !== number - 1) tour.setMediaByIndex(number - 1);
+          return;
+        }
+      } catch { /* The native viewer may still be starting. */ }
+    }
     if (frame.src !== url.href) frame.src = url.href;
   }
   function openSharedScene() {
