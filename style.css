@@ -133,7 +133,8 @@ header,.brand,.reserve,.light,.solid,.outline,.scene-option,.side-note,.channel-
   height: 214px;
   perspective: 850px;
   cursor: grab;
-  touch-action: pan-y;
+  touch-action: none;
+  -webkit-touch-callout: none;
   user-select: none;
 }
 .destination-cube {

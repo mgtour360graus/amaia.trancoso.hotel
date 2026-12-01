@@ -159,35 +159,68 @@ function destinationDirectory() {
     if (motion.matches) pauseAndSelect();
   }
 
-  function endDrag(event) {
-    if (event.pointerId !== drag?.id) return;
+  function beginDrag(id, x, y) {
+    stopRotation();
+    suppressFaceClick = false;
+    drag = { id, x, y, yaw, pitch, moved: false };
+    stage.classList.add('dragging');
+  }
+
+  function moveDrag(x, y) {
+    if (!drag.moved && Math.hypot(x - drag.x, y - drag.y) < 6) return;
+    drag.moved = true;
+    yaw = drag.yaw + (x - drag.x) * 90 / Math.max(70, cube.offsetWidth * .65);
+    pitch = Math.max(-42, Math.min(24, drag.pitch - (y - drag.y) * .32));
+    draw();
+  }
+
+  function finishDrag() {
     suppressFaceClick = drag.moved;
     drag = null;
     stage.classList.remove('dragging');
     if (suppressFaceClick) selectTurn(nearestTurn());
   }
 
-  stage.addEventListener('pointerdown', event => {
-    if (!event.isPrimary || event.button !== 0) return;
-    stopRotation();
-    drag = { id: event.pointerId, x: event.clientX, y: event.clientY, yaw, pitch };
-    stage.classList.add('dragging');
-    drag.moved = false;
-  });
+  // Follow one finger on the stable stage while the individual cube faces rotate.
+  const touchEvents = 'ontouchstart' in window;
+  if (touchEvents) {
+    stage.addEventListener('touchstart', event => {
+      if (drag || event.touches.length !== 1) return;
+      const finger = event.changedTouches[0];
+      beginDrag(finger.identifier, finger.clientX, finger.clientY);
+    }, { passive: true });
+    stage.addEventListener('touchmove', event => {
+      const finger = Array.from(event.changedTouches).find(t => t.identifier === drag?.id);
+      if (!finger) return;
+      moveDrag(finger.clientX, finger.clientY);
+      if (drag.moved && event.cancelable) event.preventDefault();
+    }, { passive: false });
+    for (const type of ['touchend', 'touchcancel']) {
+      stage.addEventListener(type, event => {
+        if (!Array.from(event.changedTouches).some(t => t.identifier === drag?.id)) return;
+        if (drag.moved && event.cancelable) event.preventDefault();
+        finishDrag();
+      }, { passive: false });
+    }
+  }
 
+  stage.addEventListener('pointerdown', event => {
+    if ((touchEvents && event.pointerType === 'touch') || !event.isPrimary || event.button !== 0) return;
+    beginDrag(event.pointerId, event.clientX, event.clientY);
+  });
   stage.addEventListener('pointermove', event => {
+    if (touchEvents && event.pointerType === 'touch') return;
     if (event.pointerType === 'mouse' && frame) stopRotation();
     if (event.pointerId !== drag?.id) return;
-    if (!drag.moved && Math.hypot(event.clientX-drag.x,event.clientY-drag.y)<6) return;
-    drag.moved = true;
-    stage.setPointerCapture(event.pointerId);
-    yaw = drag.yaw + (event.clientX - drag.x) * .65;
-    pitch = Math.max(-42, Math.min(24, drag.pitch - (event.clientY - drag.y) * .32));
-    draw();
+    moveDrag(event.clientX, event.clientY);
+    if (drag.moved && !stage.hasPointerCapture(event.pointerId)) stage.setPointerCapture(event.pointerId);
   });
-
   for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) {
-    stage.addEventListener(type, endDrag);
+    stage.addEventListener(type, event => {
+      if (touchEvents && event.pointerType === 'touch') return;
+      if (type === 'lostpointercapture' && event.target !== stage) return;
+      if (event.pointerId === drag?.id) finishDrag();
+    });
   }
 
   feature.addEventListener('click', event => {
