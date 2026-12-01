@@ -1,0 +1,49 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><title>Visor AMAIA</title>
+<style>html,body,iframe{width:100%;height:100%;border:0;margin:0;display:block;overflow:hidden}</style>
+<iframe title="Tour 360° AMAIA" allow="fullscreen; xr-spatial-tracking; gyroscope; accelerometer" allowfullscreen></iframe>
+<script>
+const frame=document.querySelector('iframe');
+const media=Number(new URLSearchParams(location.search).get('media-index'))||1;
+async function startTour() {
+  await navigator.serviceWorker.register('panoramas-sw.js');
+  await navigator.serviceWorker.ready;
+  if (!navigator.serviceWorker.controller) {
+    await new Promise(resolve => navigator.serviceWorker.addEventListener('controllerchange', resolve, {once:true}));
+  }
+  frame.src='index.htm?media-index='+media+'&skip-loading';
+}
+startTour().catch(error => { document.body.textContent = 'Falha ao abrir o tour. Atualize a página para tentar novamente.'; console.error(error); });
+let root,scene,muted,vr;
+function report(type, values){parent.postMessage({type,...values},'*');}
+setInterval(()=>{
+  if(!root){
+    try {root=frame.contentWindow.tour?._getRootPlayer?.();} catch {return;}
+  }
+  if(!root?.mainPlayList)return;
+  const index=root.mainPlayList.get('selectedIndex');
+  const win=frame.contentWindow;
+  const nativeButton=win.document.querySelector('button[aria-label="Silenciar música"],button[aria-label="Ativar música"]');
+  if(nativeButton) nativeButton.hidden=true;
+  const mute=win.amaiaDisco ? win.amaiaDisco.muted || win.amaiaDisco.paused : root.get('mute');
+  const mode=root.getMainViewer()?.get('viewMode');
+  if(index>=0 && index!==scene){scene=index;report('amaia-active-scene',{scene});}
+  if(typeof mute==='boolean' && muted!==mute){muted=mute;report('amaia-sound-state',{enabled:!mute});}
+  if(mode && mode!==vr){vr=mode;report('amaia-vr-state',{active:mode!=='standard'});}
+},180);
+window.addEventListener('message',event=>{
+  if(event.source!==parent || !root)return;
+  if(event.data?.type==='amaia-set-mute' && typeof event.data.muted==='boolean'){
+    const win=frame.contentWindow, mute=event.data.muted;
+    root.set('mute',mute);
+    const music=win.amaiaDisco;
+    if(music){
+      const button=win.document.querySelector('button[aria-label="Silenciar música"],button[aria-label="Ativar música"]');
+      if(button && music.muted!==mute)button.click();
+      music.muted=mute;
+      if(!mute && music.paused)music.play().catch(()=>{});
+    }
+    if(win.amaiaBoasVindas)win.amaiaBoasVindas.muted=mute;
+  }
+  if(event.data?.type==='amaia-toggle-vr')root.toggleVR();
+});
+</script></html>

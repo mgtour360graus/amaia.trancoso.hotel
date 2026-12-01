@@ -1,0 +1,271 @@
+#: locale=pt
+
+## Action
+
+### URL
+LinkBehaviour_8CB6686F_2638_88D4_41C1_743EEFB80C18.source = https://mgtour360.com.br/
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_AC8A6EA0_262B_884C_41C3_653418A4F615.toolTip = Entrada
+HotspotPanoramaOverlayArea_0E9CF693_2228_984C_41B6_D3C098A947A5.toolTip = Suíte Aguá
+HotspotPanoramaOverlayArea_6FA39D9C_267B_8874_41C3_6E09E68E6650.toolTip = Suíte Areia
+HotspotPanoramaOverlayArea_69446241_267B_78CC_41C3_779DE3CE2B81.toolTip = Suíte Bosque
+HotspotPanoramaOverlayArea_14294f884c974492bf834af0871708fb.toolTip = Suíte Céu
+HotspotPanoramaOverlayArea_6EB5220A_2668_985C_41B9_486BD9D2F67A.toolTip = Suíte Mar
+HotspotPanoramaOverlayArea_729E1088_263F_B85C_41A5_76F719ACC9B7.toolTip = Suíte Orquídea
+HotspotPanoramaOverlayArea_0E2EBF1F_2239_8874_418C_CA07A2E9B8F0.toolTip = Suíte Sol
+HotspotPanoramaOverlayArea_32E82148_2EF8_B8DC_41C3_C5C88AA05E9F.toolTip = Suíte Violeta
+HotspotPanoramaOverlayArea_0E876C65_223B_88D4_41C4_42738451F1DA.toolTip = Suíte estrela
+
+## Media
+
+### Title
+panorama_1E97F949_FBD6_4F73_9C65_FC8A0BAD73B8.label = Academia
+panorama_5C7C9D10_CD1E_4849_A646_E1EAE1C19D9D.label = Acesso Suíte Nuvem
+panorama_2EA3F7DA_65FD_4E71_8875_57190D020AF2.label = Acesso ao restaurante à noite
+panorama_376073F2_4F2F_4AAD_BB48_E4A4A53CF83F.label = Acesso aos sanitários
+panorama_7B4760C2_E654_4DB4_99AA_B2EBA8E6795E.label = Acesso com escada e painel decorativo — provável acesso à Safira
+panorama_F584E2AD_3CE3_4F0C_A73D_0DF50266C09A.label = Acesso externo ao bloco Bosque / Céu
+panorama_180C669A_4BFC_43C7_93C7_53F16D9C1107.label = Amaia Alto
+panorama_3DF44F3C_B8A5_4BA8_83ED_21377A10D894.label = Amaia Frente
+panorama_F4B5A41C_2946_466B_9ED2_F1C82DD03643.label = Amaia em cima
+panorama_80721521_34A5_4BF5_956E_32B9DB7CD01E.label = Amaia manhã
+panorama_95107D2C_1A64_484B_AE27_F47F6E8E1DF1.label = Bar / restaurante à noite
+panorama_76D672A3_7A5B_4330_A09E_D9A24E91F7F1.label = Cabana de massagem — exterior
+panorama_17FF9447_135D_4D3B_BFAD_7E72211FCCDF.label = Cabana do Pescador Guiu - Barra do Rio Trancoso
+panorama_EA4D016E_5C5E_41F7_AD7D_A3803EA34BEA.label = Caminhos e acessos entre os bangalôs
+panorama_12F254F2_EE93_43B0_B0DA_1AC1A7E80911.label = Caminhos e acessos entre os bangalôs
+panorama_B14CCD34_F5DD_405E_B0C6_DB6F721C348A.label = Caminhos e acessos entre os bangalôs
+panorama_D63B0CDA_003F_4344_A656_4325044CB564.label = Caminhos e acessos entre os bangalôs
+panorama_6A244A85_FB9C_4E32_A7C1_47658551782D.label = Caminhos e acessos entre os bangalôs
+panorama_9E580923_886F_49E5_96A5_D3EA854F6073.label = Caminhos e acessos entre os bangalôs
+panorama_5D6AE3A4_079D_43E9_BBE4_243C6B5F3183.label = Circulação com painel colorido e escada
+panorama_25ABDE4F_5BB2_47AA_ADF5_64C622BEDE51.label = Circulação e acessos externos aos blocos
+panorama_3253100E_1CD8_419D_B422_F2867F513A32.label = Circulação e acessos externos aos blocos
+panorama_1768A45F_BFC5_417C_9459_0FF20F7875E4.label = Circulação e acessos externos aos blocos
+panorama_4A602E70_2FE3_46F6_97FE_8F2E24EC422D.label = Circulação e acessos externos aos blocos
+panorama_B1699A78_FDE0_4D24_A354_82CD82346471.label = Circulação e acessos externos aos blocos
+panorama_A4EC6839_EEE5_430E_B71C_DEE416680C8B.label = Deck de descanso junto ao jardim
+panorama_637DE444_99D9_4D89_BF6B_441CC7A207A0.label = Deck e espreguiçadeiras à beira-mar
+panorama_D90C08F5_9007_40BE_AD15_A29111F22C63.label = Deck e espreguiçadeiras à beira-mar
+panorama_FD0BD9FD_1610_4E37_ADC3_34DE1A7ED830.label = Entorno do Quadrado e mirante
+panorama_2DFC47F5_C41B_48C7_A645_C4046584D73F.label = Entorno do Quadrado e mirante
+panorama_B4099132_968A_4842_8D52_FE7DAF344017.label = Entorno do Quadrado e mirante
+panorama_B2FD1367_59E3_4529_B120_7AE2FBCA22CE.label = Entrada do hotel — portão aberto
+panorama_34BBCDA8_682C_4E66_8394_8B1ABC648038.label = Entrada externa à noite
+panorama_C866D300_E36C_40E3_A8B9_391AE258C133.label = Falésias Pedras Grandes caídas
+panorama_7FB0F7B9_BDF8_4AD7_A7DF_BC513E71CE5F.label = Falésias Pedras Grandes caídas 1
+panorama_DF0B5194_AE38_45F3_A7E9_C406BAE24129.label = Falésias Pedras Grandes caídas 2
+panorama_0B3B6283_FFF5_4B9D_AF4F_D7FA5C0BBA20.label = Falésias Pedras Grandes caídas 3
+panorama_3295B0E5_2332_47C9_927F_0A3F57C1048E.label = Frente da praia
+panorama_1A1FE925_1C84_4F98_92BF_7CEFBCF47773.label = Frente da praia
+panorama_BBD45015_3046_4A63_8769_3F2FD47CB152.label = Frente da praia
+panorama_D55A8693_DC9E_40BE_A488_83361963CAB2.label = Frente da praia à noite
+panorama_389B77F1_7EE8_45CE_A64D_BE7565C3AB55.label = Frente da praia à noite
+panorama_7ACBFB4E_A9A3_4305_8B35_367A40304865.label = Frente da praia à noite
+panorama_AD7E3B06_F493_4392_B572_7AA3F6536A22.label = Frente da praia à noite
+panorama_973677F1_A844_4B99_9305_E03C5103CB63.label = Frente da praia à noite
+panorama_D53AA6C1_3A72_4BF2_B852_702604C5E12B.label = Frente da praia — beira-mar
+panorama_223E8719_311F_45DC_A7DD_6046D264AC03.label = Frente da praia — beira-mar
+panorama_C25AE1B9_50BD_4DB9_ABDC_2192A15BB71B.label = Frente da praia — beira-mar
+panorama_ED3D5E37_5E74_43EC_B8CF_ABE073EAE821.label = Frente da praia — espreguiçadeiras e cabanas
+panorama_1B7DA4DB_AC38_4DD8_B12F_E42550B2B0D5.label = Frente da praia — espreguiçadeiras e cabanas
+panorama_A420B052_11B8_497E_BDAF_288EB997A407.label = Frente da praia — espreguiçadeiras e cabanas
+panorama_C9EC9F8A_9D25_4F20_8283_D828F9A6AE9E.label = Frente da praia — espreguiçadeiras e cabanas
+panorama_1F9A2B8D_3B59_4AA8_839A_9314CE4EFF1E.label = Frente da praia — faixa de areia e estrutura do hotel
+panorama_EA657721_49F1_4D3E_BEC6_E69FC27965AF.label = Frente da praia — faixa de areia e estrutura do hotel
+panorama_A27B2458_2B28_45C9_B501_15F63AEBCF32.label = Frente da praia — faixa de areia e estrutura do hotel
+panorama_35150FB7_86EB_41FB_88F4_40FAF486EB88.label = Frente da praia — faixa de areia e estrutura do hotel
+panorama_A5AA537B_5F48_476A_8290_3B557770DF13.label = Frente da praia — faixa de areia e estrutura do hotel
+panorama_A821AAF5_0E0A_4105_A18A_6332948156E0.label = Hidromassagem
+panorama_8B443F1E_C284_414F_BF7A_D61A74D65C43.label = Igreja do Quadrado — exterior
+panorama_F7B57DCF_45E5_4A5F_9B21_80EB0E5B0843.label = Igreja do Quadrado — exterior
+panorama_729B2B76_218D_4949_B437_6319B3C5D542.label = Igreja do Quadrado — exterior
+panorama_D704EF8B_5A94_4AE2_B4CD_84EA4FB7DE39.label = Igreja do Quadrado — interior
+panorama_7086940B_AFAE_4F79_8F87_BF6480B3A578.label = Igreja do Quadrado — lateral e entorno
+panorama_174F41BC_C553_4F86_B427_8C899EC17E92.label = Igreja do Quadrado — lateral e entorno
+panorama_A7EFE194_CBD8_40A6_8641_0147635D6042.label = Igrejinha do Quadrado -  Igreja de São João Batista
+panorama_E04BC26A_922D_497E_A084_3FF595B287F5.label = Interior do lounge coberto frente à praia
+panorama_2939F1A2_2332_4DFE_BF3B_FFAF10639E32.label = Jacuzzi — área de hidromassagem junto à academia
+panorama_BAC43A47_1258_4464_B191_65981A34CD79.label = Jardim
+panorama_CDA7A923_A10C_4AA9_9364_EDB6C48F251B.label = Jardim
+panorama_FF9A0212_F889_4516_9FC2_8A602251EE69.label = Jardim e caminho à noite
+panorama_D9D5B204_19C6_44DE_9F2D_15ABA9B4341E.label = Jardim e escultura à noite
+panorama_F5F8352C_498C_43D9_920F_AD061201EBCC.label = Jardim e escultura à noite
+panorama_7273281F_E76C_44CF_8952_521437A92770.label = Jardim e passarelas de acesso à praia
+panorama_74B9AACE_1137_4C43_8E79_A35E50CD9709.label = Jardim e passarelas de acesso à praia
+panorama_70EF66CF_8574_4965_ADC5_DE9347B6E3BE.label = Jardim e passarelas de acesso à praia
+panorama_4B277955_E296_4DBA_88EA_99521967E16F.label = Jardim e passarelas de acesso à praia
+panorama_02875C1C_0E88_48DF_9D7B_9CA185FA57B9.label = Jardim e passarelas de acesso à praia
+panorama_DB4046C8_7CB6_4B27_9CDC_E03E4A924975.label = Jardim e passarelas de acesso à praia
+panorama_F618F688_02F4_401D_8EB0_2FC0BE296BB9.label = Jardim e passarelas de acesso à praia
+panorama_2F2B524E_9BB7_4E03_AEB8_1506C5252821.label = Lounge coberto e circulação à noite
+panorama_541FB79C_89C4_4A98_888F_25A91D5E7B34.label = Lounge coberto e circulação à noite
+panorama_179958AE_72F0_496C_A5E2_9C4ABFABEB31.label = Lounge coberto e circulação à noite
+panorama_89FFA34F_03A0_49CB_A295_7C208356F5C4.label = Lounge coberto e circulação à noite
+panorama_E3744E06_B637_406B_90AA_34DDD3D32364.label = Lounge e pátio junto ao restaurante
+panorama_5FC9D60E_ABA3_4F77_BB20_80A9DD2D01DD.label = Lounge e pátio junto ao restaurante
+panorama_EE1FB4B3_2E8D_480C_A435_8E4D9DA76122.label = Lounge e pátio junto ao restaurante
+panorama_EFFFDCA1_B6AB_4842_97AC_B61C2A881549.label = Massagem — segunda captação das duas macas
+panorama_C932E6F2_6502_45F6_AE4D_227DDF067B36.label = Nascer do sol na praia
+panorama_0C78145B_5212_4C66_A917_D0F7E7DC46EE.label = Passarela de entrada
+panorama_E6CB5CB6_2B87_4E40_8E8E_E2C540F3D9B6.label = Passarelas e jardim à noite
+panorama_7023480C_657C_49A0_A01C_840E39B86A13.label = Passarelas e jardim à noite
+panorama_99A6D5E1_F134_47B3_BE24_453B69B0DD52.label = Passarelas e jardim à noite
+panorama_F0B8B7C8_6787_4DC1_9331_3A5CD6E21F1E.label = Passarelas e jardim à noite
+panorama_1A676808_A5E7_4E41_AB47_E9C22136A069.label = Ponte de acesso
+panorama_1E90EE59_F43A_46BE_AE68_58BA14F9D9D2.label = Ponte e passarela no jardim
+panorama_A3A4452A_F354_4CB1_828D_CA6FDE0992D9.label = Praia de Itapororoca
+panorama_74628A90_EF5E_4BB8_B79B_A05B6134A26F.label = Praia de Itapororoca 2
+panorama_3BBEE97A_9CB2_4F2D_A1CB_BBDB04A8BF5F.label = Praia de Taípe
+panorama_BA282137_C6DE_44AA_91EA_CCA2F27B5DCA.label = Praia de Taípe
+panorama_EC42449C_583B_4B11_9182_BA73653C6669.label = Praia de Taípe
+panorama_9605176F_6EEE_49E3_8A00_588D407D363D.label = Praia dos Nativos — casinha
+panorama_52997939_A23A_4233_BBEC_3F30F9B399DF.label = Praia dos Nativos — casinha
+panorama_F54293EF_E8AC_401C_A787_181C610A6509.label = Praia dos Nativos — casinha
+panorama_0EDE96F7_60BB_4E65_B5A8_AE026B539D2F.label = Praia dos Nativos — casinha
+panorama_E2DB2A43_1440_4B95_BE7D_D1DBFDF2DC50.label = Praia dos Nativos — casinha
+panorama_5697DAD1_F082_476B_ABD6_9AFB414B771F.label = Praia dos Nativos — casinha
+panorama_86B8AFB9_1183_4A37_81D7_19C96927669A.label = Praia dos Nativos — casinha
+panorama_237B57D7_0A8C_4546_8C21_F156377CAB2E.label = Praia dos Nativos — casinha
+panorama_D789B1B3_B90C_47BD_8181_8269AED55BCD.label = Praia dos Nativos — entorno da barra
+panorama_AA001806_A319_450F_BDF7_B7B2FA18110B.label = Praia dos Nativos — entorno da barra
+panorama_90FFE57F_C429_4214_A9F6_D164C5AD0623.label = Praia dos Nativos — entorno da barra
+panorama_A883AA6C_C397_420C_80DC_84B75E217138.label = Praia dos Nativos — entorno da barra
+panorama_5B4E2BD5_58BA_45CC_A566_A95D93B2ACF3.label = Pátio externo à noite
+panorama_AD7F71AA_93D2_495B_B6A3_778445992382.label = Pátio externo à noite
+panorama_D57D3368_63A7_4919_99BE_DD1E648F9D79.label = Recepção
+panorama_A1441922_1D97_4DD7_9D2B_80FACAF5B6A6.label = Recepção
+panorama_0F2691EB_0356_4626_BA19_AEB4EECD5C5E.label = Restaurante e balcão do bar
+panorama_00928EB8_F0EB_4AFC_83C3_BDF7EABCCF23.label = Restaurante e balcão do bar
+panorama_C72B578B_2DAF_409E_8634_165669A3324B.label = Restaurante e balcão do bar
+panorama_0D453114_F71B_4458_A3BD_0890A41D14AC.label = Restaurante e balcão do bar à noite
+panorama_6FE3C9B6_2BCD_4A47_A72E_3BCDE0C8C54B.label = Restaurante e balcão do bar à noite
+panorama_C2D65C66_38D6_4115_8BA8_AE4F9860219D.label = Restaurante e varanda frente à praia
+panorama_B5550AF3_A7F8_4F64_9BAD_8AD8F3E69650.label = Restaurante e varanda frente à praia
+panorama_9DA83B9B_4F24_4410_BE67_A45D5BFDEFDE.label = Restaurante e varanda frente à praia
+panorama_7EB35830_E0B6_4155_8F81_0724E7857145.label = Restaurante — mesa de café da manhã
+panorama_81CC6A3A_5982_4CFB_94CF_D44116CCF5E7.label = Restaurante — mesa de café da manhã
+panorama_8A24CE57_8C6B_4A6A_975C_10AAAB4396BE.label = Restaurante — mesa de café da manhã
+panorama_3C237519_39C1_40E9_B054_BB2232CCE55E.label = Sanitários da área comum
+panorama_8161388C_B4BE_467E_8FE2_59420ABF9A89.label = Sanitários da área comum
+panorama_5F64523B_4FE1_4F3A_B4B1_B3D4E583DE86.label = Suíte Areia
+panorama_85352FE6_CCE2_4294_B894_AF5F60152911.label = Suíte Areia
+panorama_84580D2A_B1A6_4D30_851E_55A33FC44AE6.label = Suíte Areia
+panorama_61F1C16B_1AC0_4836_B210_EF2296DFF4C9.label = Suíte Areia
+panorama_B1A445F3_04D6_4521_B573_A92AE2A0025A.label = Suíte Areia
+panorama_6027D436_7B1F_44E2_831D_C395EF0DF572.label = Suíte Bosque
+panorama_5B02A5AE_D70E_4C50_9D33_87F5CF330D0A.label = Suíte Bosque
+panorama_292F6568_6926_4CBA_B7A8_766FF0FD2AC0.label = Suíte Bosque
+panorama_613602AE_1E1C_4DD1_809C_DA5C76B105C0.label = Suíte Bosque
+panorama_8BA51B3C_D637_46F0_A770_657CCA2CFED2.label = Suíte Bosque
+panorama_CDC4D175_87C9_4DC0_AB0E_CA86224C7B9C.label = Suíte Bosque
+panorama_9ED0FB71_13BF_434D_B825_50361962900E.label = Suíte Bosque
+panorama_A830790A_EE98_4955_A1A6_DEEA35344571.label = Suíte Bromélia — porta
+panorama_9889FE13_8B27_4821_8180_F17F99B4C0E3.label = Suíte Céu
+panorama_D16700C5_9A32_4A37_8835_4AC9AF76C33D.label = Suíte Céu
+panorama_1D4A6E3B_EB9D_49B7_8B28_F9DDDA07ACFA.label = Suíte Céu
+panorama_DF584622_AA12_4A1B_98C7_D5DA7BDBE000.label = Suíte Céu · Varanda
+panorama_DFE9C8E9_C8C9_4EAD_9813_9EF6489EBCA4.label = Suíte Estrela
+panorama_6AAD7BCC_9F1B_4D85_A62C_C749F8368D7F.label = Suíte Estrela
+panorama_4595FAB6_DD5A_4E40_B1DB_EB45B54FC9F5.label = Suíte Estrela
+panorama_4D5C93CA_1F56_4196_A538_E7061D4CC764.label = Suíte Estrela
+panorama_7A83D675_BCBD_4B83_B5A1_5815B2C90A8F.label = Suíte Estrela
+panorama_0B75FC77_499D_442E_A36F_5A94487BF9A9.label = Suíte Estrela
+panorama_25F4E6C7_40A1_437B_9609_86789AD45C5C.label = Suíte Estrela
+panorama_CEC188C4_EF44_407B_99CB_85BFFAF8738F.label = Suíte Hibisco — porta
+panorama_1F8DD645_DADA_40F1_81D8_E60DDD56303A.label = Suíte Lírio — porta
+panorama_F7D9EBBD_3D25_42B4_9830_C5B74C8348AD.label = Suíte Mar
+panorama_BA952E45_B8A1_42FE_9C75_906F7DCF8510.label = Suíte Mar
+panorama_57DFDDA9_E501_4C6F_AFAB_B2BC78909CF4.label = Suíte Mar
+panorama_2490435B_02D6_4A2F_9087_7FECC54326FC.label = Suíte Mar
+panorama_6F185F0D_BB36_4C7E_A569_94FDCFB735D2.label = Suíte Mar
+panorama_1426EB5A_FF70_44C9_B8B7_32F02EB683C7.label = Suíte Nuvem
+panorama_40C49782_763C_440D_9CC1_F255CE0C42D3.label = Suíte Nuvem
+panorama_59EE7418_AB1A_4460_8410_79355367C29F.label = Suíte Nuvem
+panorama_70B899AF_37D3_409F_896A_ED7E23EED01A.label = Suíte Nuvem
+panorama_2296EB87_9C31_4D43_AED5_CFCC2EE08872.label = Suíte Nuvem
+panorama_6ACA18BF_2BED_4F56_91C5_A5FAEF22417C.label = Suíte Nuvem
+panorama_FF9A1EC2_8201_4A59_AFC0_BBD7AE638EE4.label = Suíte Nuvem
+panorama_66EA91DF_56DE_49CB_9195_D3003F45E02C.label = Suíte Nuvem
+panorama_6DBD55D1_DBAB_4800_A65B_78A2FF227FBC.label = Suíte Orquídea — porta
+panorama_B5C9A676_E444_45C4_BCD3_8635E7CECACE.label = Suíte Primavera
+panorama_4497CD24_FD90_4042_A5A0_74EA6F3EF409.label = Suíte Primavera
+panorama_E7338ACE_B434_4E7B_98E3_6389C4BA16AB.label = Suíte Primavera
+panorama_A5289D73_E6D2_4834_A7AC_88DCBC9D120E.label = Suíte Primavera
+panorama_1AF06006_8E16_49C3_94F0_7FF37F8CA53A.label = Suíte Primavera
+panorama_5AF9AA0A_53A0_43E2_91DA_7CD5DAA3345B.label = Suíte Primavera — porta
+panorama_F633054A_456C_4CE1_85CC_B2821505CB30.label = Suíte Safira
+panorama_D65F883E_FE37_458F_9E49_C9F49E20E4C9.label = Suíte Safira
+panorama_E50D1739_26ED_4D53_8C06_49275DD8A5AB.label = Suíte Safira
+panorama_07AFB222_8FF9_4750_B090_A04A52E8E434.label = Suíte Safira
+panorama_640574C5_7D51_4034_AFE6_A59F252C0435.label = Suíte Safira
+panorama_CC106F63_8B98_46B9_BE72_77BECE43B699.label = Suíte Safira
+panorama_85446DE7_377E_4871_A7C8_B4FF47C7BB3B.label = Suíte Safira
+panorama_1D5E8390_FE47_4D00_B7B9_0F7DFD59B0A4.label = Suíte Safira
+panorama_8CB4EDA2_4D37_4562_86CA_DEC161ED31AB.label = Suíte Safira
+panorama_50720ADE_2A2D_4FB2_8C46_2941EE83C7EF.label = Suíte Safira
+panorama_BEC1F8EF_0432_4C54_89A7_4D5BCF9620F1.label = Suíte Safira
+panorama_E10E622D_4483_434B_9C0B_52AA1B525011.label = Suíte Sol
+panorama_43471515_B97B_4657_BBBB_E1293D9E6FD8.label = Suíte Sol
+panorama_0F5DB7D2_55F5_4048_BAF6_F3DBF0D10ADC.label = Suíte Sol
+panorama_A997A43C_B96D_485F_B795_AEA31DC1FB9B.label = Suíte Sol
+panorama_6C43059B_3457_4208_8D0A_506B7251B4A7.label = Suíte Sol
+panorama_40DFDD7E_2038_420E_B9D2_9DC8DDA70665.label = Suíte Sol
+panorama_CFD0688D_FE4D_4896_AF7D_3E649904F5DC.label = Suíte Sol
+panorama_0483F833_CD3E_44CE_9E41_A21C4BEF63BD.label = Suíte Sol
+panorama_5E75AEA1_DABE_47A7_851D_4279CD606ECE.label = Suíte Sol
+panorama_610CDCD3_5818_437C_B2BC_B693C1C654C2.label = Suíte Sol
+panorama_216495EA_8A90_4008_AFD4_15EE6CE10C86.label = Suíte Sol
+panorama_7CA9E6DB_D703_4E9B_B52D_3E298EBB7FD6.label = Suíte Sol
+panorama_42A4D79E_11DC_4C38_9484_6885A6DE79DE.label = Suíte Violeta
+panorama_B2F80231_B03F_4F0D_9CED_6A3F1FC5971B.label = Suíte Violeta
+panorama_62EDC27F_F75B_43E7_A001_EAC8BDA82D7D.label = Suíte Violeta
+panorama_037B40A7_B648_4235_B385_7DD23C23AB32.label = Suíte Violeta
+panorama_213C60EA_A705_40A9_BC09_A5E6ED252F60.label = Suíte Violeta
+panorama_B7B92D21_0969_4186_8E7A_79095EB8D9EE.label = Suíte Violeta
+panorama_72CFC090_3FE3_4D4B_B1E3_9CDF09643D43.label = Suíte Violeta
+panorama_A23F647D_41A4_43C5_99D4_98411E3D98C2.label = Suíte Violeta — porta
+panorama_56AE0B5B_1CCC_4CEF_B53D_350042C275A3.label = Suíte Água
+panorama_110AA899_E3D7_47EB_B8CD_2EB790561ABF.label = Suíte Água
+panorama_C3EC97DC_140F_4AF3_B355_4B2AD74BC5AF.label = Suíte Água
+panorama_0412BF0D_79D8_4F1B_9EB5_50361447234B.label = Suíte Água
+panorama_5BAF93E0_D78C_4365_9C26_A03F4E696DB5.label = Suíte Água
+panorama_DECFD0CD_1D4C_426B_856A_C23E11D92F07.label = Suíte Água
+panorama_0B27DD2F_5F8B_4763_9BE3_B9E5210E6F78.label = Suíte Água
+panorama_0F1BF691_CC09_4516_84B5_25512F21A6A9.label = Suíte Água
+panorama_C8CDA819_5FF0_4DAB_8A38_D2A7078933A9.label = Suíte Água
+panorama_AED1B373_2A64_4ECA_8FEB_E0100892CA1B.label = Suíte Água
+panorama_F2E859B0_6679_4A28_B6C0_73AE966C037C.label = Suíte Água
+panorama_16A5C552_6BB0_425E_B6C4_C994E1CABE7F.label = Suíte Água
+panorama_77585DA4_03C5_4547_BF6C_D3D4FCE61E59.label = Suíte Água
+panorama_36E0AE13_ABEE_433D_9B92_FDD9EF0569CE.label = Suíte Água
+panorama_3EBC58F2_6672_43C3_A158_1F26BF094240.label = Área de chegada de veículos
+panorama_BA8CA7A1_4FC7_46E3_A3AD_4861A5CB1288.label = Área de descanso em frente à praia
+panorama_B8228433_49ED_480F_87CE_2F6B0245A0E2.label = Área externa com lounge coberto
+panorama_238D0D10_FE40_455A_921E_894B239E750A.label = Área externa com lounge coberto
+
+## Right Click Menu
+
+### Text
+menuItem_8B8D992F_263F_8854_41AF_5053E62B4844.label = MY MG TOUR 360 GRAUS 
+
+## Skin
+
+### Button
+Button_AB2052EF_2627_79D4_41B3_B1DE5BF9BC3D.label = Copiar link
+Button_AB2052EF_2627_79D4_41B3_B1DE5BF9BC3D_mobile.label = Copiar link
+
+### Tooltip
+Button_AB2052EF_2627_79D4_41B3_B1DE5BF9BC3D.toolTip = Copiar link deste ambiente
+Button_AB2052EF_2627_79D4_41B3_B1DE5BF9BC3D_mobile.toolTip = Copiar link deste ambiente
+
+## Tour
+
+### Description
+tour.description = Hotel pé na areia em Trancoso
+
+### Title
+tour.name = AMAIA Hotel Boutique de Luxo em Trancoso
