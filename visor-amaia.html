@@ -13,7 +13,7 @@ async function startTour() {
   frame.src='index.htm?media-index='+media+'&skip-loading';
 }
 startTour().catch(error => { document.body.textContent = 'Falha ao abrir o tour. Atualize a página para tentar novamente.'; console.error(error); });
-let root,scene,muted,vr;
+let root,scene,sceneName,muted,vr;
 function report(type, values){parent.postMessage({type,...values},'*');}
 setInterval(()=>{
   if(!root){
@@ -26,7 +26,10 @@ setInterval(()=>{
   if(nativeButton) nativeButton.hidden=true;
   const mute=win.amaiaDisco ? win.amaiaDisco.muted || win.amaiaDisco.paused : root.get('mute');
   const mode=root.getMainViewer()?.get('viewMode');
-  if(index>=0 && index!==scene){scene=index;report('amaia-active-scene',{scene});}
+  const name=root.mainPlayList.get('items')?.[index]?.get('media')?.get('label');
+  if(index>=0 && (index!==scene || name!==sceneName)){
+    scene=index;sceneName=name;report('amaia-active-scene',{scene,name});
+  }
   if(typeof mute==='boolean' && muted!==mute){muted=mute;report('amaia-sound-state',{enabled:!mute});}
   if(mode && mode!==vr){vr=mode;report('amaia-vr-state',{active:mode!=='standard'});}
 },180);

@@ -313,11 +313,21 @@ content.addEventListener('click', event => {
 const sceneDrawer = document.querySelector('#sceneDrawer');
 const sceneToggle = document.querySelector('#sceneToggle');
 const sceneToggleLabel = document.querySelector('#sceneToggleLabel');
+let activePanoramaName = '';
+window.addEventListener('message', event => {
+  const viewer = document.querySelector('.panorama-underlay');
+  if (event.source !== viewer?.contentWindow || event.data?.type !== 'amaia-active-scene') return;
+  activePanoramaName = typeof event.data.name === 'string' ? event.data.name.trim() : '';
+  updateDrawerLabel();
+});
 let drawerOpen = false;
 let drawerAnimation;
 
 function updateDrawerLabel() {
-  sceneToggleLabel.textContent = t(drawerOpen ? 'sceneTrayClose' : 'sceneTray');
+  const action = t(drawerOpen ? 'sceneTrayClose' : 'sceneTray');
+  sceneToggleLabel.textContent = activePanoramaName || action;
+  sceneToggle.setAttribute('aria-label', activePanoramaName ? activePanoramaName + ' · ' + action : action);
+  sceneToggle.title = sceneToggle.getAttribute('aria-label');
 }
 
 function setDrawerOpen(open, immediate = false) {
