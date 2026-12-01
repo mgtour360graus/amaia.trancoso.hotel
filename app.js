@@ -112,7 +112,12 @@ function destinationDirectory() {
     suppressFaceClick = false;
   }, true);
 
+  const faces = [...cube.querySelectorAll('button.destination-face')];
   function draw() {
+    faces.forEach((face, index) => {
+      const visible = Math.cos((yaw + index * 90) * Math.PI / 180) > 0.12;
+      face.style.pointerEvents = visible ? 'auto' : 'none';
+    });
     cube.style.transform = `rotateX(${pitch}deg) rotateY(${yaw}deg)`;
   }
 
